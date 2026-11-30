@@ -2,6 +2,12 @@
 
 A Python Command-Line Interface diagnostic and alternative Access Point (AP) recommender for **ITB Jatinangor** across four buildings: **Gedung Utama**, **KOICA**, **GKU3**, and **GKU1**.
 
+## Group 11
+- Keizha Azhfary Hasyim (13226041)
+- Ridhwan Salim Ahmadi (13526045)
+- Sritrusta Aulia Rizqi Ghashiya (13526049)
+- Rizqi Radhitya Rachman (13526053)
+
 ## Repository Structure
 
 - `main_program.py` — Core hotspot diagnostic and AP recommendation program.
